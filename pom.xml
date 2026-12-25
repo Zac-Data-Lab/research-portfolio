@@ -1,24 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
     <modelVersion>4.0.0</modelVersion>
-    <!-- Project from https://start.vaadin.com/c10ac65e-9f3a-4497-b26c-172a674881f3 -->
+
+    <!-- Project information -->
     <groupId>com.zachariah</groupId>
     <artifactId>research-portfolio</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>jar</packaging>
-    
+
     <properties>
         <java.version>21</java.version>
         <vaadin.version>25.4.0</vaadin.version>
     </properties>
-    
+
+    <!-- Spring Boot parent -->
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
         <version>4.2.0</version>
         <relativePath/>
     </parent>
-    
+
+    <!-- Vaadin dependency management -->
     <dependencyManagement>
         <dependencies>
             <dependency>
@@ -30,45 +36,65 @@
             </dependency>
         </dependencies>
     </dependencyManagement>
-    
+
+    <!-- Dependencies -->
     <dependencies>
+
         <dependency>
             <groupId>com.vaadin</groupId>
-            <!-- Replace artifactId with vaadin-core to use only free components -->
             <artifactId>vaadin</artifactId>
         </dependency>
+
         <dependency>
             <groupId>com.vaadin</groupId>
             <artifactId>vaadin-dev</artifactId>
             <optional>true</optional>
         </dependency>
+
         <dependency>
             <groupId>com.vaadin</groupId>
             <artifactId>vaadin-spring-boot-starter</artifactId>
         </dependency>
+
+        <!-- Automatic application restart during development -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-devtools</artifactId>
+            <scope>runtime</scope>
+            <optional>true</optional>
+        </dependency>
+
+        <!-- Testing -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>
             <scope>test</scope>
         </dependency>
+
         <dependency>
             <groupId>com.vaadin</groupId>
             <artifactId>browserless-test-spring</artifactId>
             <scope>test</scope>
         </dependency>
+
     </dependencies>
-    
+
+    <!-- Build configuration -->
     <build>
         <defaultGoal>spring-boot:run</defaultGoal>
+
         <plugins>
+
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
             </plugin>
+
             <plugin>
                 <groupId>com.vaadin</groupId>
                 <artifactId>vaadin-maven-plugin</artifactId>
                 <version>${vaadin.version}</version>
+
                 <executions>
                     <execution>
                         <goals>
@@ -76,32 +102,42 @@
                         </goals>
                     </execution>
                 </executions>
+
             </plugin>
+
         </plugins>
     </build>
-    
+
+    <!-- Maven repositories -->
     <repositories>
+
         <repository>
             <id>central</id>
             <url>https://repo.maven.apache.org/maven2</url>
+
             <snapshots>
                 <enabled>false</enabled>
             </snapshots>
         </repository>
+
         <repository>
             <id>vaadin-directory</id>
             <url>https://maven.vaadin.com/vaadin-addons</url>
         </repository>
+
     </repositories>
-    
+
     <pluginRepositories>
-        <!-- Central first to avoid unnecessary lookups from maven.vaadin.com for all artifacts -->
+
         <pluginRepository>
             <id>central</id>
             <url>https://repo.maven.apache.org/maven2</url>
+
             <snapshots>
                 <enabled>false</enabled>
             </snapshots>
         </pluginRepository>
+
     </pluginRepositories>
+
 </project>

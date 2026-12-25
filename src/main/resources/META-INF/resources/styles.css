@@ -1,1 +1,25 @@
 /* Add your styles here */
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&display=swap');
+
+html, body {
+    font-family: 'Lato', Arial, sans-serif;
+}
+
+/* Sidebar navigation */
+.sidebar-link {
+    transition: color 0.25s ease;
+}
+
+.sidebar-link:hover {
+    color: #E8B5B5 !important;
+}
+
+/* Contact links */
+.contact-link {
+    transition: color 0.25s ease;
+}
+
+.contact-link:hover {
+    color: #A22128 !important;
+}
