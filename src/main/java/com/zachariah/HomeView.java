@@ -294,9 +294,8 @@ public class HomeView extends HorizontalLayout {
                 .set("margin", "24px 0 8px 0");
 
         Paragraph interests = new Paragraph(
-                "Computational Genomics & Epigenomics | "
-                        + "Computational Immunogenomics | "
-                        + "Machine & Deep Learning for Disease Research | Systems Biology"
+                "Machine learning & Deep learning | Computational Genomics & Epigenomics | "
+                        + "Computational Immunogenomics | Disease Research"
         );
 
         styleParagraph(interests);
