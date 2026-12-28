@@ -23,3 +23,74 @@ html, body {
 .contact-link:hover {
     color: #A22128 !important;
 }
+
+/* ================================
+   MOBILE RESPONSIVE DESIGN
+================================ */
+
+@media screen and (max-width: 768px) {
+
+    /* Main layout */
+    .portfolio-layout {
+        flex-direction: column !important;
+        height: auto !important;
+        min-height: 100vh;
+        overflow: visible !important;
+    }
+
+    /* Sidebar becomes a top navigation area */
+    .portfolio-sidebar {
+        width: 100% !important;
+        min-width: 0 !important;
+        height: auto !important;
+        padding: 20px !important;
+        overflow: visible !important;
+    }
+
+    /* Sidebar brand */
+    .sidebar-brand {
+        font-size: 21px !important;
+        margin: 0 0 15px 0 !important;
+    }
+
+    /* Main content */
+    .portfolio-content {
+        width: 100% !important;
+        height: auto !important;
+        padding: 25px 20px !important;
+        overflow: visible !important;
+    }
+
+    /* Profile image */
+    .profile-photo {
+        width: 100% !important;
+        max-width: 290px;
+        height: auto !important;
+        aspect-ratio: 290 / 320;
+        object-fit: cover;
+    }
+
+    /* Main heading */
+    .main-heading {
+        font-size: 28px !important;
+    }
+
+    /* Role subtitle */
+    .role-subtitle {
+        font-size: 17px !important;
+        line-height: 1.5;
+    }
+
+    /* Navigation links */
+    .sidebar-link {
+        font-size: 14px !important;
+        padding: 8px 10px !important;
+        white-space: nowrap;
+    }
+
+    /* Contact links */
+    .social-links {
+        flex-wrap: wrap;
+        gap: 15px !important;
+    }
+}

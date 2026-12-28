@@ -25,11 +25,11 @@ public class HomeView extends HorizontalLayout {
 
         // =============================================================================================================
                                                                                               // MAIN PAGE CONFIGURATION
-
         setWidthFull();
         setHeight("100vh");
         setSpacing(false);
         setPadding(false);
+        addClassName("portfolio-layout");
 
         getStyle()
                 .set("overflow", "hidden")
@@ -37,10 +37,9 @@ public class HomeView extends HorizontalLayout {
 
         // =============================================================================================================
                                                                                                          // LEFT SIDEBAR
-
-
         VerticalLayout sidebar = new VerticalLayout();
 
+        sidebar.addClassName("portfolio-sidebar");
         sidebar.setWidth("300px");
         sidebar.setMinWidth("300px");
         sidebar.setHeightFull();
@@ -57,6 +56,7 @@ public class HomeView extends HorizontalLayout {
         // NAME / LOGO
 
         H2 brand = new H2("Zachariah Njayi");
+        brand.addClassName("sidebar-brand");
 
         brand.getStyle()
                 .set("color", "#FFFFFF")
@@ -82,9 +82,9 @@ public class HomeView extends HorizontalLayout {
 
         // =============================================================================================================
                                                                                                     // MAIN CONTENT AREA
-
-
         content = new VerticalLayout();
+
+        content.addClassName("portfolio-content");
 
         content.setWidthFull();
         content.setHeightFull();
@@ -109,6 +109,7 @@ public class HomeView extends HorizontalLayout {
         homeSection.setId("home");
 
         H1 heading = new H1("Zachariah H. Njayi");
+        heading.addClassName("main-heading");
 
         heading.getStyle()
                 .set("font-size", "36px")
@@ -119,6 +120,7 @@ public class HomeView extends HorizontalLayout {
         Span role = new Span(
                         "Computer Science | Biology & Chemistry | Computational Biology"
         );
+        role.addClassName("role-subtitle");
 
         role.getStyle()
                 .set("font-size", "24px")
@@ -137,7 +139,7 @@ public class HomeView extends HorizontalLayout {
                 "/images/profile.jpeg",
                 "Zachariah H. Njayi"
         );
-
+        photo.addClassName("profile-photo");
         photo.setWidth("290px");
         photo.setHeight("320px");
 
@@ -164,6 +166,7 @@ public class HomeView extends HorizontalLayout {
         // EDUCATION HEADING
         H2 educationHeading = sectionHeading("Education.");
         educationHeading.setId("education");
+        educationHeading.getStyle().set("margin-top", "55px");
 
         Div educationAccent = decorativeDash();
 
@@ -935,6 +938,7 @@ public class HomeView extends HorizontalLayout {
         HorizontalLayout socialLinks = new HorizontalLayout(
                 linkedIn, github, facebook, cvLink
         );
+        socialLinks.addClassName("social-links");
 
         socialLinks.setSpacing(true);
         socialLinks.getStyle().set("gap", "24px");
