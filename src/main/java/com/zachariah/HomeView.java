@@ -103,8 +103,6 @@ public class HomeView extends HorizontalLayout {
 
         // =============================================================================================================
                                                                                                          // HOME SECTION
-
-
         Div homeSection = new Div();
         homeSection.setId("home");
 
@@ -114,22 +112,25 @@ public class HomeView extends HorizontalLayout {
         heading.getStyle()
                 .set("font-size", "36px")
                 .set("font-weight", "600")
+                .set("line-height", "1.3")
                 .set("color", "#171717")
                 .set("margin", "0 0 12px 0");
 
         Span role = new Span(
-                        "Computer Science | Biology & Chemistry | Computational Biology"
+                "Computer Science | Biology & Chemistry | Computational Biology"
         );
         role.addClassName("role-subtitle");
 
         role.getStyle()
                 .set("font-size", "24px")
                 .set("font-weight", "600")
-                .set("color", RED);
+                .set("line-height", "1.4")
+                .set("color", RED)
+                .set("margin", "0");
 
-        // DECORATIVE DASH
-
+// DECORATIVE DASH
         Div accent = decorativeDash();
+
 
         // =============================================================================================================
                                                                                                    // PROFILE PHOTOGRAPH
@@ -163,6 +164,7 @@ public class HomeView extends HorizontalLayout {
         );
 
         styleParagraph(bio);
+
         // EDUCATION HEADING
         H2 educationHeading = sectionHeading("Education.");
         educationHeading.setId("education");
@@ -174,9 +176,11 @@ public class HomeView extends HorizontalLayout {
         H2 degree1 = new H2("1. B.Sc. in Computer Science");
 
         degree1.getStyle()
-                .set("font-size", "20px")
+                .set("font-size", "19px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
-                .set("margin", "0 0 8px 0");
+                .set("margin", "20px 0 8px 0");
 
         Paragraph university1 = new Paragraph(
                 "Islamic University of Madinah | Madinah, Saudi Arabia"
@@ -274,7 +278,7 @@ public class HomeView extends HorizontalLayout {
                                                                                                      // RESEARCH SECTION
         Div researchSection = new Div();
         researchSection.setId("research");
-        researchSection.getStyle().set("padding-top", "55px");
+        researchSection.getStyle().set("padding-top", "15px");
 
         H2 researchHeading = sectionHeading("Research.");
 
@@ -283,9 +287,11 @@ public class HomeView extends HorizontalLayout {
         H2 interestLabel = new H2("Research Interests:");
 
         interestLabel.getStyle()
-                .set("font-size", "16px")
+                .set("font-size", "18px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
-                .set("margin", "0 0 12px 0");
+                .set("margin", "24px 0 8px 0");
 
         Paragraph interests = new Paragraph(
                 "Computational Genomics & Epigenomics | "
@@ -314,9 +320,10 @@ public class HomeView extends HorizontalLayout {
         styleParagraph(researchFocus);
 
         researchFocus.getStyle()
-                .set("margin", "0 0 30px 0");
+                .set("margin", "0 0 15px 0");
 
         H2 publicationsHeading = sectionHeading("Publications.");
+        publicationsHeading.getStyle().set("margin-top", "30px");
 
         Div publicationsAccent = decorativeDash();
 
@@ -346,8 +353,6 @@ public class HomeView extends HorizontalLayout {
 
         // =============================================================================================================
                                                                                              // OTHER PORTFOLIO SECTIONS
-
-
         Div projectsSection =
                 createSection("projects", "Projects.");
 
@@ -367,8 +372,10 @@ public class HomeView extends HorizontalLayout {
 
         project1.getStyle()
                 .set("font-size", "19px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
-                .set("margin", "20px 0 10px 0");
+                .set("margin", "20px 0 8px 0");
 
         Paragraph project1Description = new Paragraph(
                 "A comparative machine learning study investigating computational "
@@ -405,8 +412,10 @@ public class HomeView extends HorizontalLayout {
 
         project2.getStyle()
                 .set("font-size", "19px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
-                .set("margin", "30px 0 10px 0");
+                .set("margin", "20px 0 8px 0");
 
         Paragraph project2Description = new Paragraph(
                 "A computational investigation of HIV-associated immune responses "
@@ -440,8 +449,10 @@ public class HomeView extends HorizontalLayout {
 
         project3.getStyle()
                 .set("font-size", "19px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
-                .set("margin", "30px 0 10px 0");
+                .set("margin", "20px 0 8px 0");
 
         Paragraph project3Description = new Paragraph(
                 "Analysing publicly available ATAC-seq datasets to investigate "
@@ -500,8 +511,10 @@ public class HomeView extends HorizontalLayout {
 
         technicalSkills.getStyle()
                 .set("font-size", "18px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
-                .set("margin", "20px 0 8px 0");
+                .set("margin", "24px 0 8px 0");
 
         Paragraph technicalSkillsText = new Paragraph(
                 "Python | Java | R | SQL | NumPy | Pandas | "
@@ -514,8 +527,10 @@ public class HomeView extends HorizontalLayout {
 
         teachingSkills.getStyle()
                 .set("font-size", "18px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
-                .set("margin", "22px 0 8px 0");
+                .set("margin", "24px 0 8px 0");
 
         Paragraph teachingSkillsText = new Paragraph(
                 "Instructor | Lesson Planning and Assessment | "
@@ -528,8 +543,10 @@ public class HomeView extends HorizontalLayout {
 
         professionalSkills.getStyle()
                 .set("font-size", "18px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
-                .set("margin", "22px 0 8px 0");
+                .set("margin", "24px 0 8px 0");
 
         Paragraph professionalSkillsText = new Paragraph(
                 "Analytical and Critical Thinking | Problem-Solving | "
@@ -573,9 +590,10 @@ public class HomeView extends HorizontalLayout {
 
         software1.getStyle()
                 .set("font-size", "19px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
-                .set("margin", "20px 0 10px 0");
-
+                .set("margin", "20px 0 8px 0");
 // DESCRIPTION
 
         Paragraph software1Description = new Paragraph(
@@ -622,13 +640,11 @@ public class HomeView extends HorizontalLayout {
 
         // =============================================================================================================
                                                                                                      // TEACHING SECTION
-
-
         Div teachingSection =
                 createSection("teaching", "Teaching.");
 
         teachingSection.getStyle()
-                .set("min-height", "320px")
+                .set("min-height", "0")
                 .set("height", "auto")
                 .set("flex-shrink", "0")
                 .set("padding-bottom", "45px");
@@ -637,6 +653,8 @@ public class HomeView extends HorizontalLayout {
 
         teachingRole.getStyle()
                 .set("font-size", "19px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
                 .set("margin", "20px 0 8px 0");
 
@@ -674,27 +692,24 @@ public class HomeView extends HorizontalLayout {
 
         // =============================================================================================================
                                                                                                // CERTIFICATIONS SECTION
-
-
         Div certificationsSection =
                 createSection("certifications", "Certifications.");
 
         certificationsSection.getStyle()
-                .set("min-height", "450px")
+                .set("min-height", "0")
                 .set("height", "auto")
                 .set("flex-shrink", "0")
                 .set("padding-bottom", "45px");
 
-
 // PYTHON PROGRAMMING
-
-
         H2 pythonCertificate = new H2(
                 "1. Introduction to Scripting in Python"
         );
 
         pythonCertificate.getStyle()
                 .set("font-size", "19px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
                 .set("margin", "20px 0 8px 0");
 
@@ -717,7 +732,6 @@ public class HomeView extends HorizontalLayout {
 
 
 // MATHEMATICS FOR MACHINE LEARNING
-
         Div certificateDivider = new Div();
 
         certificateDivider.getStyle()
@@ -732,8 +746,10 @@ public class HomeView extends HorizontalLayout {
 
         mathematicsCertificate.getStyle()
                 .set("font-size", "19px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
-                .set("margin", "0 0 8px 0");
+                .set("margin", "20px 0 8px 0");
 
         Paragraph mathematicsProvider = new Paragraph(
                 "DeepLearning.AI | Coursera"
@@ -769,8 +785,10 @@ public class HomeView extends HorizontalLayout {
 
         bioinformaticsCertificate.getStyle()
                 .set("font-size", "19px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
-                .set("margin", "0 0 8px 0");
+                .set("margin", "20px 0 8px 0");
 
         Paragraph bioinformaticsProvider = new Paragraph(
                 "King Abdullah University of Science and Technology (KAUST) | Coursera"
@@ -811,7 +829,7 @@ public class HomeView extends HorizontalLayout {
                 createSection("awards", "Awards & Honours.");
 
         awardsSection.getStyle()
-                .set("min-height", "260px")
+                .set("min-height", "0")
                 .set("height", "auto")
                 .set("flex-shrink", "0")
                 .set("padding-bottom", "45px");
@@ -824,6 +842,8 @@ public class HomeView extends HorizontalLayout {
 
         scholarshipTitle.getStyle()
                 .set("font-size", "19px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
                 .set("margin", "20px 0 8px 0");
 
@@ -875,7 +895,7 @@ public class HomeView extends HorizontalLayout {
                 createSection("contact", "Contact.");
 
         contactSection.getStyle()
-                .set("min-height", "300px")
+                .set("min-height", "0")
                 .set("height", "auto")
                 .set("flex-shrink", "0")
                 .set("padding-bottom", "50px");
@@ -883,9 +903,11 @@ public class HomeView extends HorizontalLayout {
         H2 contactHeading = new H2("Get in Touch");
 
         contactHeading.getStyle()
-                .set("font-size", "19px")
+                .set("font-size", "18px")
+                .set("font-weight", "600")
+                .set("line-height", "1.4")
                 .set("color", "#222222")
-                .set("margin", "20px 0 15px 0");
+                .set("margin", "24px 0 8px 0");
 
         Paragraph email = new Paragraph(
                 "Email: zachariahnjayi@gmail.com"
@@ -1015,6 +1037,8 @@ public class HomeView extends HorizontalLayout {
         heading.getStyle()
                 .set("color", RED)
                 .set("font-size", "25px")
+                .set("font-weight", "600")
+                .set("line-height", "1.3")
                 .set("margin", "0 0 10px 0");
 
         return heading;
@@ -1022,8 +1046,6 @@ public class HomeView extends HorizontalLayout {
 
 
     // RED DECORATIVE DASH
-
-
     private Div decorativeDash() {
 
         Div dash = new Div();
@@ -1051,8 +1073,8 @@ public class HomeView extends HorizontalLayout {
 
         section.getStyle()
                 .set("width", "100%")
-                .set("min-height", "220px")
-                .set("padding-top", "55px")
+                .set("min-height", "0")
+                .set("padding-top", "15px")
                 .set("box-sizing", "border-box");
 
         H2 heading = sectionHeading(title);
