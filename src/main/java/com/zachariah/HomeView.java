@@ -14,7 +14,7 @@ import com.vaadin.flow.router.PageTitle;
 import com.vaadin.flow.router.Route;
 
 @Route("")
-@PageTitle("Zachariah H. Njayi | Academic Portfolio")
+@PageTitle("Zachariah H. Njayi | Research Portfolio")
 public class HomeView extends HorizontalLayout {
 
     private static final String BURGUNDY = "#A22128";
