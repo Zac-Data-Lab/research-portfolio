@@ -117,7 +117,7 @@ public class HomeView extends HorizontalLayout {
                 .set("margin", "0 0 12px 0");
 
         Span role = new Span(
-                        "Computer Science | Biology | Computational Biology"
+                        "Computer Science | Biology & Chemistry | Computational Biology"
         );
 
         role.getStyle()
@@ -269,8 +269,6 @@ public class HomeView extends HorizontalLayout {
 
 // =====================================================================================================================
                                                                                                      // RESEARCH SECTION
-
-
         Div researchSection = new Div();
         researchSection.setId("research");
         researchSection.getStyle().set("padding-top", "55px");
@@ -415,7 +413,7 @@ public class HomeView extends HorizontalLayout {
 
         styleParagraph(project2Description);
         Paragraph project2Period = new Paragraph(
-                "Period: January 2026 – Present"
+                "Period: January 2027 – Present"
         );
 
         project2Period.getStyle()
@@ -423,16 +421,63 @@ public class HomeView extends HorizontalLayout {
                 .set("color", "#777777")
                 .set("margin-top", "5px");
 
+// PROJECT 3
+
+        Div project3Divider = new Div();
+
+        project3Divider.getStyle()
+                .set("width", "100%")
+                .set("height", "1px")
+                .set("background-color", "#E5E5E5")
+                .set("margin", "25px 0");
+
+        H2 project3 = new H2(
+                "3. Computational Analysis of Chromatin Accessibility in Immune Cells"
+        );
+
+        project3.getStyle()
+                .set("font-size", "19px")
+                .set("color", "#222222")
+                .set("margin", "30px 0 10px 0");
+
+        Paragraph project3Description = new Paragraph(
+                "Analysing publicly available ATAC-seq datasets to investigate "
+                        + "chromatin accessibility patterns across human immune-cell "
+                        + "populations. The project involves identifying cell-type-specific "
+                        + "accessible genomic regions, characterising enriched transcription "
+                        + "factor motifs, and investigating potential regulatory relationships "
+                        + "between chromatin accessibility and gene expression, with the aim "
+                        + "of characterising regulatory signatures associated with immune-cell "
+                        + "function and activation."
+        );
+
+        styleParagraph(project3Description);
+
+        Paragraph project3Period = new Paragraph(
+                "Period: December 2026 – Present"
+        );
+
+        project3Period.getStyle()
+                .set("font-size", "14px")
+                .set("color", "#777777")
+                .set("margin-top", "5px");
+
+
         projectsSection.add(
                 project1,
                 project1Description,
                 project1Period,
                 projectDivider,
+
                 project2,
                 project2Description,
-                project2Period
-        );
+                project2Period,
+                project3Divider,
 
+                project3,
+                project3Description,
+                project3Period
+        );
 
 // =====================================================================================================================
 // SKILLS & COMPETENCIES SECTION
